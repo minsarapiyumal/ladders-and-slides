@@ -1,0 +1,30 @@
+{
+  "name": "Ladders & Slides — Multiplayer Board Game",
+  "short_name": "Ladders & Slides",
+  "description": "Play Ladders & Slides (49 to 400 squares) solo vs AI Bots, Local Pass & Play (2-6), or Online Wi-Fi/Data Multiplayer (2-6).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090d16",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

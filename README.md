@@ -42,7 +42,7 @@ A responsive, zero-backend **Ladders & Slides** Progressive Web App (PWA) suppor
 
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/<YOUR_GITHUB_USERNAME>/ladders-and-slides.git
+   git clone https://github.com/minsarapiyumal/ladders-and-slides.git
    ```
 2. Open `index.html` directly in any modern browser (Chrome, Edge, Firefox, Safari) — no build step or server required.
 
